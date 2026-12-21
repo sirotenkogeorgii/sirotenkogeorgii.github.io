@@ -253,6 +253,9 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .post-date { color: var(--muted); font-size: 1.0625rem; margin-bottom: 2rem; }
 
+/* Images in posts: never wider than the text column. */
+.post img { display: block; max-width: 100%; height: auto; margin: 0 auto 0.5rem; }
+
 .empty { color: var(--muted); font-style: italic; }
 
 /* Code and math */
